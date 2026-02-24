@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Sentiment Perceptron</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Анализ тональности</h1>
+    <p class="subtitle">Введите отзыв — модель определит настроение</p>
+
+    <textarea id="reviewInput" placeholder="Например: great movie with amazing acting"></textarea>
+
+<div class="buttons">
+    <button id="analyzeBtn" class="primary-btn">Оценить</button>
+    <button id="trainingBtn" class="secondary-btn">Показать обучение</button>
+</div>
+
+<div id="trainingInfo" class="training hidden"></div>
+<div id="result" class="result hidden"></div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

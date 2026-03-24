@@ -73,3 +73,6 @@ w = w + \eta (y - \hat{y}) x
 ### `POST /predict`
 Принимает текст и возвращает:
 
+## Визуальный интерфейс
+
+https://sentiment-perceptron-webapp.onrender.com
